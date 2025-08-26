@@ -1,6 +1,6 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
+Hola! Mi nombre es [Juan Ignacio Mouriño Atela].
 
-En mi tiempo libre me gusta...
+En mi tiempo libre me gusta hacer los talleres
 
-Mi instrucción favorita del manual de intel es...
+Mi instrucción favorita del manual de intel es ADC
